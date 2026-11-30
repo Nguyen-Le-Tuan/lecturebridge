@@ -13,7 +13,7 @@ dependencies = [
     "nvidia-cublas-cu12>=12,<13; sys_platform == 'linux' and platform_machine == 'x86_64'",
     "nvidia-cudnn-cu12>=9,<10; sys_platform == 'linux' and platform_machine == 'x86_64'",
     "uvicorn>=0.52.4",
-    "whisperlivekit[translation]==0.2.26",
+    "whisperlivekit[translation]==0.2.28",
 ]
 
 [project.optional-dependencies]
